@@ -46,20 +46,23 @@ An end-to-end interactive dashboard for analyzing and forecasting renewable ener
 ## 📁 Project Structure
 
 ```
-Forecast/
-├── dashboard.py                    # Main Streamlit dashboard application
-├── advanced_forecasting.py        # Enhanced forecasting models with tuning
-├── data_pipeline.py               # Data management and quality monitoring
-├── Training_pipeline.py           # Original model training script
-├── Forecasting.py                 # Basic forecasting script
-├── EDA_forecast.ipynb             # Exploratory data analysis notebook
-├── run_dashboard.py               # Dashboard launcher and setup script
+india-renewable-energy-dashboard/
+├── README.md                      # Main documentation
+├── LICENSE                        # MIT License
 ├── requirements.txt               # Python dependencies
-├── README.md                      # This file
-├── serialized_wind_model.json     # Trained wind energy model
-├── serialized_solar_model.json    # Trained solar energy model
-├── serialized_res_model.json      # Trained other renewable energy model
-└── renewable_energy.db            # SQLite database (created automatically)
+├── .gitignore                     # Git ignore rules
+├── dashboard.py                   # Main Streamlit application
+├── advanced_forecasting.py       # Advanced ML forecasting models
+├── data_pipeline.py              # Automated data management
+├── Training_pipeline.py          # Model training pipeline
+├── run_dashboard.py              # Application launcher with setup
+├── Dockerfile                    # Docker container configuration
+├── docker-compose.yml            # Docker orchestration
+├── DOCKER_GUIDE.md              # Docker deployment guide
+├── EDA_forecast.ipynb           # Exploratory data analysis notebook
+├── serialized_wind_model.json   # Pre-trained wind energy model
+├── serialized_solar_model.json  # Pre-trained solar energy model
+└── serialized_res_model.json    # Pre-trained other renewable model
 ```
 
 ## 🛠️ Installation & Setup
