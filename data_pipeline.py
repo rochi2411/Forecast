@@ -376,7 +376,7 @@ def main():
             print(f"\nLatest data quality score: {quality_history.iloc[0]['quality_score']:.1f}/100")
         
         # Export data
-        pipeline.export_data('csv', 'latest_renewable_energy_data')
+        # pipeline.export_data('csv', 'latest_renewable_energy_data')
         
     else:
         print("Pipeline failed. Check logs for details.")
