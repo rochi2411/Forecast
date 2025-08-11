@@ -46,7 +46,7 @@ An end-to-end interactive dashboard for analyzing and forecasting renewable ener
 ## 📁 Project Structure
 
 ```
-india-renewable-energy-dashboard/
+Forecast/
 ├── README.md                      # Main documentation
 ├── LICENSE                        # MIT License
 ├── requirements.txt               # Python dependencies
@@ -76,7 +76,8 @@ india-renewable-energy-dashboard/
 
 1. **Clone or download the project**
    ```bash
-   cd /path/to/project/Forecast
+   git clone https://github.com/rochi2411/Forecast.git
+   cd Forecast
    ```
 
 2. **Install dependencies**
